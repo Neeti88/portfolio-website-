@@ -35,11 +35,12 @@
         <nav aria-label="Primary Navigation">
             <ul class="nav-links">
                 <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
+                <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+        <button id="themeToggle">Toggle Theme</button>
 
     </header>
 
@@ -103,7 +104,13 @@
         </p>
 
     </footer>
+<script>
+const themeButton = document.getElementById("themeToggle");
 
+themeButton.addEventListener("click", function(){
+    document.body.classList.toggle("dark-mode");
+});
+</script>
 </body>
 
 </html>

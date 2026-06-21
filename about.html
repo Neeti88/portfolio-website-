@@ -20,6 +20,7 @@
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
     </nav>
+    <button id="themeToggle">Toggle Theme</button>
 </header>
 
 <main>
@@ -44,6 +45,12 @@
 <footer role="contentinfo">
     <p>&copy; 2026 Neeti Singh</p>
 </footer>
+<script>
+const themeButton = document.getElementById("themeToggle");
 
+themeButton.addEventListener("click", function(){
+    document.body.classList.toggle("dark-mode");
+});
+</script>
 </body>
 </html>
